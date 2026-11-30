@@ -13,5 +13,5 @@ week,date,quiz,quiz_content,theme,n_class,stub_class,name_class,description_clas
 12,2026/11/11,5,Weeks 10 - 11,Visualizing,12,maps,Maps,Maps in ggplot; mapping data to maps; projections,11,,interactivity,2026/11/16,,,,,,,,
 13,2026/11/18,,,Interactivity,13,interactivity,Interactivity,Interactive charts & tables; custom charts with D3 and Claude; intro to Shiny apps and dashboards,12,,story-telling,2026/11/30,,,,,3,final-report,Final Report,2026/12/06
 14,2026/11/25,,,,,,Thanksgiving - no class,,,,,,,,,,,,,
-15,2026/12/02,,,Communicating,14,story-telling,Story Telling & Publishing,Telling stories; slide design; giving a talk; publishing your report as a Quarto site on GitHub Pages,,,,,,,,,4,presentation,Presentation,2026/12/08
+15,2026/12/02,,,Communicating,14,story-telling,Story Telling & Publishing,"<b>No class - <a href='https://youtu.be/LXpWg-BSReU' target='_blank'>watch the recorded lecture</a></b><br>Telling stories; slide design; giving a talk; publishing your report as a Quarto site on GitHub Pages",,,,,,,,,4,presentation,Presentation,2026/12/08
 16,2026/12/09,,,Communicating,15,final-presentations,Final Presentations,In-class presentation showcase w/Q&A,,,,,,,,,,,,

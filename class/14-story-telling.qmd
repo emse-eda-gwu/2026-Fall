@@ -8,5 +8,13 @@ execute:
   message: false
 ---
 
+<center>
+
+No class this week - this lecture is pre-recorded. 
+
+[**Watch the recording here**](https://youtu.be/LXpWg-BSReU)
+
+</center>
+
 ```{r child = here::here("fragments", "class.qmd")}
 ```
