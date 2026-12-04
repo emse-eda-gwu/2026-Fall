@@ -1191,7 +1191,7 @@
     "href": "project/4-presentation.html",
     "title": "Final Presentation",
     "section": "",
-    "text": "Due: Dec 08 by 11:59pm\nWeight: This assignment is worth 6% of your final grade.\nPurpose: purpose\nAssessment: Your submission will be assessed using the rubric at the bottom of this page.\nMake a slideshow presentation of your findings in your final report. You may do one of the following:\nWe will watch all the presentations together during the period scheduled for the exam (December 13, 2023).\nBelow is a list of specific items your presentation should include.",
+    "text": "Due: Dec 08 by 11:59pm\nWeight: This assignment is worth 6% of your final grade.\nPurpose: purpose\nAssessment: Your submission will be assessed using the rubric at the bottom of this page.\nMake a slideshow presentation of your findings in your final report and present it live, in person, on December 9. See the Final Presentations page for the time and location.\nAll teams are expected to attend the entire presentation block, not just their own time slot. Plan for as many of your team members as possible to be in the room for the full session, both to watch the other teams present and to answer questions about your own project.\nBelow is a list of specific items your presentation should include.",
     "crumbs": [
       "Final Project",
       "Final Presentation"
@@ -1209,33 +1209,22 @@
     ]
   },
   {
-    "objectID": "project/4-presentation.html#recording-strategies",
-    "href": "project/4-presentation.html#recording-strategies",
-    "title": "Final Presentation",
-    "section": "2. Recording strategies",
-    "text": "2. Recording strategies\nIf you choose to record your presentation, I recommend using Zoom. Have someone share their screen showing the slides and talk over the slides while recording the call.\nAnother option is to use a screen recording program, such as Quicktime (mac only), to record a screen recording on someone talking over the slides, though this may be challenging if not all teammates can be in the same room.",
-    "crumbs": [
-      "Final Project",
-      "Final Presentation"
-    ]
-  },
-  {
     "objectID": "project/4-presentation.html#content",
     "href": "project/4-presentation.html#content",
     "title": "Final Presentation",
-    "section": "3. Content",
-    "text": "3. Content\nYour slides do not need to include the detailed code used to conduct your analysis - that should be accessible from your report. Rather, the purpose of your presentation is to present the “big picture” overview of your project. You should discuss:\n\nWhat you studied and why it matters (i.e. your research question).\nWhat data you used (describe your sources)\nWhat you found (show polished charts, discuss key results).\nAny conclusions or new hypotheses you learned from your analyses.",
+    "section": "2. Content",
+    "text": "2. Content\nYour slides do not need to include the detailed code used to conduct your analysis - that should be accessible from your report. Rather, the purpose of your presentation is to present the “big picture” overview of your project. You should discuss:\n\nWhat you studied and why it matters (i.e. your research question).\nWhat data you used (describe your sources)\nWhat you found (show polished charts, discuss key results).\nAny conclusions or new hypotheses you learned from your analyses.",
     "crumbs": [
       "Final Project",
       "Final Presentation"
     ]
   },
   {
-    "objectID": "project/4-presentation.html#publish",
-    "href": "project/4-presentation.html#publish",
+    "objectID": "project/4-presentation.html#pre-recorded-backup-option",
+    "href": "project/4-presentation.html#pre-recorded-backup-option",
     "title": "Final Presentation",
-    "section": "4. Publish",
-    "text": "4. Publish\nIf you recorded a video, publish your video recording on the web (e.g. via Youtube, Vimeo, etc.), then send a link to the published video in a DM to Professor Helveston on slack.\nOnly one team member needs to publish the video.",
+    "section": "3. Pre-recorded backup option",
+    "text": "3. Pre-recorded backup option\nPresenting live is the default. If a travel restriction or some other conflict will keep one or more of your teammates from presenting live, your team may pre-record your presentation instead. This is a backup option, not an alternative to showing up, so message Professor Helveston on Slack as soon as you know you’ll need it.\nIf you go this route:\n\nYour team is still expected to attend the presentation block in person. We’ll play your recording live in class during your time slot, and the teammates in the room will answer questions afterward.\nThe recording must follow the same format guidelines above (10 minutes max, and each team member presents at least one slide).\nPublish the video on the web (e.g. YouTube, Vimeo, etc.; an unlisted link is fine), then send a link to the published video in a DM to Professor Helveston on Slack by December 8. Only one team member needs to do this.\n\nTo record, I recommend using Zoom. Have someone share their screen showing the slides, and have each person talk over their slides while recording the call. Another option is a screen recording program such as QuickTime (Mac only), though this can be tricky if not all teammates can be in the same room.",
     "crumbs": [
       "Final Project",
       "Final Presentation"
@@ -1245,8 +1234,8 @@
     "objectID": "project/4-presentation.html#submit",
     "href": "project/4-presentation.html#submit",
     "title": "Final Presentation",
-    "section": "5. Submit",
-    "text": "5. Submit\nPush your slides (as a pdf, pptx, or qmd – whatever you used to make them) to your team’s repo (eda-f26/eda-team-&lt;letter&gt;, where &lt;letter&gt; is your team letter), inside the 4-presentation/ folder, using GitHub Desktop.\n\n\n\n\n\n\nNoteRemember\n\n\n\nThis deliverable isn’t submitted until it’s pushed to your team repo. Any team member can push – there’s no need to designate just one person. Go look at your repo on GitHub.com and confirm the work is actually there before you call this done.",
+    "section": "4. Submit",
+    "text": "4. Submit\nPush your slides (as a pdf, pptx, or qmd – whatever you used to make them) to your team’s repo (eda-f26/eda-team-&lt;letter&gt;, where &lt;letter&gt; is your team letter), inside the 4-presentation/ folder, using GitHub Desktop.\n\n\n\n\n\n\nNoteRemember\n\n\n\nThis deliverable isn’t submitted until it’s pushed to your team repo. Any team member can push – there’s no need to designate just one person. Go look at your repo on GitHub.com and confirm the work is actually there before you call this done.",
     "crumbs": [
       "Final Project",
       "Final Presentation"
