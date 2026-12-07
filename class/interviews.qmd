@@ -6,7 +6,7 @@ execute:
   message: false
 ---
 
-> **Due**: Students will sign up for individual meetings during finals week (Dec 07 - 08).
+> **Due**: Final interviews will be held virtually December 07-11. Sign up for an individual meeting [here]({{< var interview >}}).
 >
 > **Weight**: This assignment is worth 10% of your final grade.
 >
