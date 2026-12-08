@@ -27,81 +27,81 @@ execute:
 {{< center >}}
 {{< middle >}}
 
-# Analysis of Global Insulin Supply
+# Why Some Populations Grow and Others Shrink:<br>Fertility, Aging, Income, and Migration
 
-## by Nick Pennino, Shannon Zhang,<br>Taegeon Bae, and Sung Jung
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# [Following the Funding:<br>DEI Trends in NSF Grants, 2018–2025](https://www.youtube.com/watch?v=ENYGzhK1u9E)
-
-## by Aisha Tarar, Chenxi Zhou, and Yousra Elzamzami
+## by Malak Al-Imari, Sara Moumadi,<br>Perla Mancilla, and Jennifer Moon
 
 ---
 
 {{< center >}}
 {{< middle >}}
 
-# Fakes on the Rise
+# The Three Clocks of Electrification:<br>EV Adoption, Charging Ports and Electricity<br>Generation Across U.S. States, 2016–2024
 
-## by Eunice, Donia, Elena, and Andrea
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# [Degrees of Inequality:<br>The Story of Education in America](https://vimeo.com/1144711990?fl=pl&fe=sh)
-
-## by Leshauna Hartman and Maya Schmidt
+## by Joseph Tian and Jinying Wu
 
 ---
 
 {{< center >}}
 {{< middle >}}
 
-# US Vehicle Market Trends Analysis:<br>Exploring Mileage, Depreciation, and Market Concentration Across Powertrains
+# Your Life in Emissions: Who Emitted<br>What, and When, Across a Lifetime
 
-## by Nithin Sarva, Jake Springer,<br>and Jagannath Narayanaswamy
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# Electric Vehicles and the<br>Future of Highway Funding
-
-## by Eric Lehman, Lydia Ko, Sam Evans, and Hailey Kopp
+## by Alyssa Korponai and Maryam Noori
 
 ---
 
 {{< center >}}
 {{< middle >}}
 
-# [Basketball Teams with Most Loyal Fans](https://www.youtube.com/watch?v=0iZg_I8PKQw)
+# Grocery Store Availability<br>Across U.S. Counties
 
-## by Evelina Naumovich and Katya Balin
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# [The Study of Home Advantage<br>in the English Premier League](https://www.youtube.com/watch?v=Mi-ABg7Z93Q)
-
-## by Badr Ismail, Sammy Sorayanejad,<br>Sergio Ley, and Tomas Haché Caro
+## by Sai Lekhana Kottiyada, Ou Pwint Phyu,<br>and Rumbidzai Paradza
 
 ---
 
 {{< center >}}
 {{< middle >}}
 
-# Trustworthiness of the<br>New York City Subway System
+# Point of Impact: Where NFL Safety Rules<br>Meet the Injuries They Target<br>and Where They Miss
 
-## by Ernest Giahyue, Lawrenz Pacayo,<br>Sean Smolyanskiy, and Yusuf Ozaydin
+## by Danial Ijaz, Jola Ojifinni, and Mahir Tajwar
+
+---
+
+{{< center >}}
+{{< middle >}}
+
+# Technology Booms and<br>the U.S. Stock Market
+
+## by Jake Horowitz, Jenna Jumaili, and Gabby Becker
+
+---
+
+{{< center >}}
+{{< middle >}}
+
+# How Instruction Language<br>Affects AI Token Usage
+
+## by Mafer Linares
+
+---
+
+{{< center >}}
+{{< middle >}}
+
+# Can AI Label AI? Classifying FDA<br>AI-Enabled Devices with Language Models
+
+## by Aidan Schurr, Josh Shapo, and Yam Kabakov
+
+---
+
+{{< center >}}
+{{< middle >}}
+
+# Cinema vs Streaming: Has Streaming<br>Overtaken the Big Screen?
+
+## by Addison Dooley, Oliver Humin,<br>Justin Ho, and Muharrem Ata Gümüşdağ
 
 ---
 
@@ -113,108 +113,22 @@ execute:
 
 ---
 
-{{< inverse >}}
-{{< center >}}
-{{< middle >}}
-
-# ✨ The Nominees for the **Shiny** Award
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# **Shiny Nominee**: Trustworthiness of the<br>New York City Subway System
-
-```{r}
-#| echo: false
-
-htmltools::tags$iframe(
-  src = 'shooting-map.html',
-  width = "100%",
-  height = "400",
-  scrolling = "no",
-  seamless = "seamless",
-  frameBorder = "0"
-)
-```
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# **Shiny Nominee**: Electric Vehicles and the<br>Future of Highway Funding
-
-::: {.col width="70%"}
-![](images/gas-tax.png){width="100%"}
-:::
-
-::: {.col width="30%"}
-(And also [this chart](https://eda.seas.gwu.edu/showcase/2026-Fall/ev-taxes.html#results))
-:::
-
----
-
-{{< center >}}
-{{< middle >}}
-
-# **Shiny Nominee**: Degrees of Inequality:<br>The Story of Education in America
-
-![](images/education.png){width="1060"}
-
----
-
-{{< inverse >}}
-{{< center >}}
-{{< middle >}}
-
-# ✨ The **Shiny** Award goes to...🥁
-
----
-
-{{< inverse >}}
-{{< center >}}
-{{< middle >}}
-
-# 🎉🎉🎉
-
-::: {.col}
-## [Electric Vehicles and the<br>Future of Highway Funding](https://eda.seas.gwu.edu/showcase/2026-Fall/name.html)
-
-#### by Eric Lehman, Lydia Ko, Sam Evans, and Hailey Kopp
-:::
-
-::: {.col}
-![](images/gas-tax.png){width="100%"}
-:::
-
----
-
 # 🗑️ The Nominees for the **Janitor** award are:
 
 ::: {.col .fragment}
-### Electric Vehicles and the Future of Highway Funding
+### [The Three Clocks of Electrification](https://eda.seas.gwu.edu/showcase/2026-Fall/electrification.html)
 
-#### by Eric Lehman, Lydia Ko, Sam Evans, and Hailey Kopp
+#### by Joseph Tian and Jinying Wu
 
-(for combining lots of different data files)
+![](images/electrification.png){width="100%"}
 :::
 
 ::: {.col .fragment}
-### Degrees of Inequality: The Story of Education in America
+### [Cinema vs Streaming: Has Streaming Overtaken the Big Screen?](https://eda.seas.gwu.edu/showcase/2026-Fall/cinema-vs-streaming.html)
 
-#### by Leshauna Hartman and Maya Schmidt
+#### by Addison Dooley, Oliver Humin, Justin Ho, and Muharrem Ata Gümüşdağ
 
-(Dealt with 52 different government Excel sheet)
-:::
-
-::: {.col .fragment}
-### Trustworthiness of the New York City Subway System
-
-#### by Ernest Giahyue, Lawrenz Pacayo,<br>Sean Smolyanskiy, and Yusuf Ozaydin
-
-(Lots of data in PDFs)
+![](images/cinema-vs-streaming.png){width="100%"}
 :::
 
 ---
@@ -233,11 +147,83 @@ htmltools::tags$iframe(
 
 # 🎉🎉🎉
 
-## Degrees of Inequality: The Story of Education in America
+::: {.col}
+## [Cinema vs Streaming: Has Streaming<br>Overtaken the Big Screen?](https://eda.seas.gwu.edu/showcase/2026-Fall/cinema-vs-streaming.html)
 
-### by Leshauna Hartman and Maya Schmidt
+#### by Addison Dooley, Oliver Humin,<br>Justin Ho, and Muharrem Ata Gümüşdağ
+:::
 
-(Final report.qmd was over 7,000 lines!)
+::: {.col}
+![](images/cinema-vs-streaming.png){width="100%"}
+:::
+
+---
+
+{{< inverse >}}
+{{< center >}}
+{{< middle >}}
+
+# ✨ The Nominees for the **Shiny** Award
+
+---
+
+{{< center >}}
+
+# **Shiny Nominee**: [Your Life in Emissions](https://alykorp-stack.github.io/your-life-in-emissions/)
+
+::: {.col width="45%"}
+![](images/life-in-emissions-screenshot.png){width="100%"}
+:::
+
+::: {.col width="55%"}
+![](images/life-in-emissions-map.png){width="100%"}
+:::
+
+---
+
+{{< center >}}
+
+# **Shiny Nominee**: [Technology Booms and the U.S. Stock Market](https://eda.seas.gwu.edu/showcase/2026-Fall/tech-booms.html)
+
+::: {.col}
+![](images/tech-booms-market-value-gdp.png){width="100%"}
+:::
+
+::: {.col}
+![](images/tech-booms-sankey.png){width="100%"}
+:::
+
+---
+
+{{< inverse >}}
+{{< center >}}
+{{< middle >}}
+
+# ✨ The **Shiny** Award goes to...🥁
+
+---
+
+{{< inverse >}}
+{{< center >}}
+{{< middle >}}
+
+# 🎉🎉🎉 It's a tie! 🎉🎉🎉
+
+::: {.col}
+## [Your Life in Emissions](https://alykorp-stack.github.io/your-life-in-emissions/)
+
+#### by Alyssa Korponai and Maryam Noori
+
+![](images/life-in-emissions-screenshot.png){width="80%"}
+:::
+
+::: {.col}
+## [Technology Booms and the U.S. Stock Market](https://eda.seas.gwu.edu/showcase/2026-Fall/tech-booms.html)
+
+#### by Jake Horowitz, Jenna Jumaili, and Gabby Becker
+
+![](images/tech-booms-sankey.png){width="100%"}
+:::
 
 ---
 
